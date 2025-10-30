@@ -1,0 +1,115 @@
+/* Estilo general */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff3f8;
+    color: #4a2c3e;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+header {
+    background-color: #ffb6c1;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 4px solid #d63384;
+}
+
+h1 {
+    color: #8b004b;
+    font-size: 2.5em;
+}
+
+/* Navegación */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #8b004b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Secciones */
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #d63384;
+    border-bottom: 2px solid #ffb6c1;
+    padding-bottom: 5px;
+}
+
+/* Imágenes */
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+    border: 2px solid #d63384;
+}
+
+/* Tablas */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid #d63384;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #ffd6e0;
+}
+
+/* Formularios */
+form {
+    background-color: #ffe6ef;
+    border: 2px solid #d63384;
+    border-radius: 10px;
+    padding: 20px;
+    width: 80%;
+    margin: 20px auto;
+}
+
+input, button {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #d63384;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #d63384;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8b004b;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    background-color: #ffb6c1;
+    padding: 10px;
+    font-size: 0.9em;
+    border-top: 4px solid #d63384;
+}
